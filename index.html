@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamronbek Ro'zmetov | Frontend Developer Portfolio</title>
+    <meta name="description" content="Kamronbek Ro'zmetov - Modern Frontend Developer Portfolio. Discover my skills in HTML, CSS, JavaScript, and Vue JS.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav id="navbar">
+        <div class="container nav-content">
+            <div class="logo">KR<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Asosiy</a></li>
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#skills">Texnologiyalar</a></li>
+                <li><a href="#projects">Loyihalar</a></li>
+                <li><a href="#certificates">Sertifikatlar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+            <div class="menu-btn" id="menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    
+    <header id="home" class="hero section">
+        <div class="container hero-grid">
+            <div class="hero-text animate-up">
+                <h2 class="greeting">Assalomu alaykum!</h2>
+                <h1 class="name">Men <span>Kamronbek Ro'zmetov</span></h1>
+                <h3 class="typing-text-container">
+                    Men <span class="typing-text"></span>
+                </h3>
+                <p class="bio">
+                    Modern va interaktiv veb-saytlar yaratuvchi Frontend dasturchiman. 
+                    Foydalanuvchilar uchun qulay va chiroyli interfeyslar yaratishga intilaman.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Bog'lanish</a>
+                    <a href="#about" class="btn btn-secondary">Ko'proq bilish</a>
+                </div>
+            </div>
+            <div class="hero-image animate-up delay-1">
+                <div class="image-wrapper">
+                    <img src="image/photo_2026-04-28_15-28-16.jpg" alt="Kamronbek Ro'zmetov">
+                    <div class="image-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-title animate-up">
+                    <h2>Men haqimda</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card animate-up">
+                        <div class="icon-box"><i class="fa-solid fa-user"></i></div>
+                        <h3>Ma'lumot</h3>
+                        <p>Tug'ilgan kun: 25/03/2010</p>
+                        <p>Manzil: O'zbekiston Respublikasi Xorazm viloyati Urganch shahri</p>
+                        <p>Email: rozmetovkamronbek2@gmail.com</p>
+                        <p>Bog'lanish: +998-97-907-50-10</p>
+                    </div>
+                    <div class="about-card animate-up delay-1">
+                        <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+                        <h3>Maqsad</h3>
+                        <p>Hozirda Frontend texnologiyalarni mukammal o'rganish va dunyo miqyosidagi loyihalarda qatnashish.</p>
+                    </div>
+                    <div class="about-card animate-up delay-2">
+                        <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
+                        <h3>Tajriba</h3>
+                        <p>HTML, CSS, JavaScript va Vue JS orqali bir qancha real loyihalar ustida ishlaganman.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-title animate-up">
+                    <h2>Texnologiyalar</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card animate-up" data-skill="HTML5">
+                        <i class="fa-brands fa-html5" style="color: #e34f26;"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-card animate-up delay-1" data-skill="CSS3">
+                        <i class="fa-brands fa-css3-alt" style="color: #1572b6;"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-card animate-up delay-2" data-skill="SCSS">
+                        <i class="fa-brands fa-sass" style="color: #cc6699;"></i>
+                        <span>SCSS</span>
+                    </div>
+                    <div class="skill-card animate-up delay-3" data-skill="JavaScript">
+                        <i class="fa-brands fa-js" style="color: #f7df1e;"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-card animate-up delay-4" data-skill="Vue JS">
+                        <i class="fa-brands fa-vuejs" style="color: #4fc08d;"></i>
+                        <span>Vue JS</span>
+                    </div>
+                    <div class="skill-card animate-up delay-5" data-skill="Tailwind">
+                        <i class="fa-solid fa-wind" style="color: #06b6d4;"></i>
+                        <span>Tailwind CSS</span>
+                    </div>
+                    <div class="skill-card animate-up delay-6" data-skill="Git">
+                        <i class="fa-brands fa-git-alt" style="color: #f05032;"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="skill-card animate-up delay-7" data-skill="GitHub">
+                        <i class="fa-brands fa-github" style="color: #ffffff;"></i>
+                        <span>GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-title animate-up">
+                    <h2>Loyihalar</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card animate-up">
+                        <div class="project-image">
+                            <img src="image/photo_2026-04-28_15-28-16.jpg" alt="Loyiha 1">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>E-Commerce Platformasi</h3>
+                            <p>Vue.js va Tailwind CSS yordamida yozilgan zamonaviy online do'kon.</p>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Ko'rish</a>
+                                <a href="#" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card animate-up delay-1">
+                        <div class="project-image">
+                            <img src="image/photo_2026-04-28_15-28-16.jpg" alt="Loyiha 2">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Ob-havo Ilovasi</h3>
+                            <p>JavaScript va ochiq API yordamida ishlaydigan ob-havo ma'lumotlari veb-ilovasi.</p>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Ko'rish</a>
+                                <a href="#" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="project-card animate-up delay-2">
+                        <div class="project-image">
+                            <img src="image/photo_2026-04-28_15-28-16.jpg" alt="Loyiha 3">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Task Manager</h3>
+                            <p>Vazifalarni boshqarish uchun qulay va chiroyli dizaynga ega web dastur.</p>
+                            <div class="project-links">
+                                <a href="#" target="_blank" class="btn btn-primary"><i class="fa-solid fa-eye"></i> Ko'rish</a>
+                                <a href="#" target="_blank" class="btn btn-secondary"><i class="fa-brands fa-github"></i> GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section id="certificates" class="certificates section">
+            <div class="container">
+                <div class="section-title animate-up">
+                    <h2>Sertifikatlar</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card animate-up">
+                        <div class="project-image">
+                            <img src="image/photo_2026-04-28_15-28-16.jpg" alt="Sertifikat">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Frontend Web Development</h3>
+                            <p>IT Markazi tomonidan berilgan malaka sertifikati.</p>
+                            <div class="project-links">
+                                <a href="image/photo_2026-04-28_15-28-16.jpg" target="_blank" class="btn btn-primary"><i class="fa-solid fa-image"></i> Ko'rish</a>
+                                <a href="#" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-link"></i> Link</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card animate-up">
+                        <div class="project-image">
+                            <img src="image/photo_2026-04-28_15-28-16.jpg" alt="Sertifikat">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Frontend Web Development</h3>
+                            <p>IT Markazi tomonidan berilgan malaka sertifikati.</p>
+                            <div class="project-links">
+                                <a href="image/photo_2026-04-28_15-28-16.jpg" target="_blank" class="btn btn-primary"><i class="fa-solid fa-image"></i> Ko'rish</a>
+                                <a href="#" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-link"></i> Link</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card animate-up">
+                        <div class="project-image">
+                            <img src="image/photo_2026-04-28_15-28-16.jpg" alt="Sertifikat">
+                            <div class="project-overlay"></div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Frontend Web Development</h3>
+                            <p>IT Markazi tomonidan berilgan malaka sertifikati.</p>
+                            <div class="project-links">
+                                <a href="image/photo_2026-04-28_15-28-16.jpg" target="_blank" class="btn btn-primary"><i class="fa-solid fa-image"></i> Ko'rish</a>
+                                <a href="#" target="_blank" class="btn btn-secondary"><i class="fa-solid fa-link"></i> Link</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-title animate-up">
+                    <h2>Aloqa</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="contact-content animate-up">
+                    <div class="contact-info">
+                        <h3>Loyihangiz bormi?</h3>
+                        <p>Men bilan bog'laning va birgalikda ajoyib narsa yaratamiz!</p>
+                        <div class="social-links">
+                            <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://telegram.org" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                            <a href="https://instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-footer">
+                        <p>&copy; 2026 Kamronbek Ro'zmetov. Barcha huquqlar himoyalangan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
